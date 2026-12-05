@@ -1,4 +1,3 @@
-
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -16,7 +15,7 @@ JAZZMIN_UI_TWEAKS = {
 }
 
 INSTALLED_APPS = [
-    'jazzmin',    
+    'jazzmin',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
@@ -35,7 +34,8 @@ INSTALLED_APPS = [
     'products',
     'user_profiles',
     'users',
-    'category'
+    'category',
+    'wishlist',
 ]
 
 MIDDLEWARE = [
@@ -105,6 +105,12 @@ STATIC_URL = 'static/'
 
 MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
+
+LOGIN_URL = 'users:login'
+LOGIN_REDIRECT_URL = 'user_profiles:profile'
+LOGOUT_REDIRECT_URL = 'users:login'
+
+DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 # Email
 # https://docs.djangoproject.com/en/6.1/topics/email/#topic-email-configuration
