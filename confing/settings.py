@@ -15,6 +15,7 @@ JAZZMIN_UI_TWEAKS = {
 }
 
 INSTALLED_APPS = [
+    'rest_framework',
     'jazzmin',
     'django.contrib.admin',
     'django.contrib.auth',
@@ -36,7 +37,6 @@ INSTALLED_APPS = [
     'users',
     'category',
     'wishlist',
-    "rest_framework",
     "rest_framework_simplejwt",
     "rest_framework_simplejwt.token_blacklist",
     "corsheaders",
