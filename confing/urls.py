@@ -10,7 +10,11 @@ urlpatterns = [
     path('api/addresses/', include('address.urls')),
     path('api/wishlist/', include('wishlist.urls')),
     path('api/orders/', include('orders.urls')),
-    path('api/v1/news/', include('news.urls')),]
+    path('api/v1/news/', include('news.urls')), 
+    path('api/v1/products/', include('products.urls')), 
+    path('api/v1/products/', include('products.urls')),
+
+]
 
 if settings.DEBUG:
     urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
